@@ -1,0 +1,61 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "tile_id": {
+      "title": "Tile Id",
+      "type": "string"
+    },
+    "layer": {
+      "title": "Layer",
+      "type": "integer"
+    },
+    "x": {
+      "title": "X",
+      "type": "number"
+    },
+    "y": {
+      "title": "Y",
+      "type": "number"
+    },
+    "type": {
+      "title": "Type",
+      "type": "string"
+    },
+    "slot_hash": {
+      "title": "Slot Hash",
+      "type": "string"
+    },
+    "z_index": {
+      "title": "Z Index",
+      "type": "integer"
+    },
+    "rotation": {
+      "default": 0.0,
+      "title": "Rotation",
+      "type": "number"
+    },
+    "group_key": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Group Key"
+    }
+  },
+  "required": [
+    "tile_id",
+    "layer",
+    "x",
+    "y",
+    "type",
+    "slot_hash",
+    "z_index"
+  ],
+  "title": "LevelTileDTO",
+  "type": "object"
+}

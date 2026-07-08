@@ -1,0 +1,8 @@
+alembic>=1.17
+fastapi>=0.125
+jsonschema>=4.25
+psycopg[binary]>=3.3
+pydantic-settings>=2.12
+redis>=7.1
+sqlmodel>=0.0.27
+uvicorn[standard]>=0.38

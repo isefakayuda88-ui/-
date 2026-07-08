@@ -1,0 +1,43 @@
+{
+  "level_id": "golden_daily_001",
+  "level_version": "v1",
+  "checksum": "golden_checksum",
+  "rule_profile_id": "rule_default_v1",
+  "config_version": "v1",
+  "asset_manifest": {},
+  "tiles": [
+    {
+      "tile_id": "golden_tile_001",
+      "layer": 0,
+      "x": 100,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_001",
+      "z_index": 1,
+      "rotation": 0,
+      "group_key": "golden_group_a"
+    },
+    {
+      "tile_id": "golden_tile_002",
+      "layer": 0,
+      "x": 190,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_002",
+      "z_index": 2,
+      "rotation": 0,
+      "group_key": "golden_group_a"
+    },
+    {
+      "tile_id": "golden_tile_003",
+      "layer": 1,
+      "x": 280,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_003",
+      "z_index": 3,
+      "rotation": 0,
+      "group_key": "golden_group_a"
+    }
+  ]
+}

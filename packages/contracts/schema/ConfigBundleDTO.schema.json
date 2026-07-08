@@ -1,0 +1,48 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "namespace": {
+      "title": "Namespace",
+      "type": "string"
+    },
+    "schema_json": {
+      "additionalProperties": true,
+      "title": "Schema Json",
+      "type": "object"
+    },
+    "value_json": {
+      "additionalProperties": true,
+      "title": "Value Json",
+      "type": "object"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "status": {
+      "title": "Status",
+      "type": "string"
+    },
+    "checksum": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Checksum"
+    }
+  },
+  "required": [
+    "namespace",
+    "schema_json",
+    "value_json",
+    "version",
+    "status"
+  ],
+  "title": "ConfigBundleDTO",
+  "type": "object"
+}

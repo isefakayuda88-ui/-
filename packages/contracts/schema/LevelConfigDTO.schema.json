@@ -1,0 +1,111 @@
+{
+  "$defs": {
+    "LevelTileDTO": {
+      "additionalProperties": false,
+      "properties": {
+        "tile_id": {
+          "title": "Tile Id",
+          "type": "string"
+        },
+        "layer": {
+          "title": "Layer",
+          "type": "integer"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "slot_hash": {
+          "title": "Slot Hash",
+          "type": "string"
+        },
+        "z_index": {
+          "title": "Z Index",
+          "type": "integer"
+        },
+        "rotation": {
+          "default": 0.0,
+          "title": "Rotation",
+          "type": "number"
+        },
+        "group_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Group Key"
+        }
+      },
+      "required": [
+        "tile_id",
+        "layer",
+        "x",
+        "y",
+        "type",
+        "slot_hash",
+        "z_index"
+      ],
+      "title": "LevelTileDTO",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "level_id": {
+      "title": "Level Id",
+      "type": "string"
+    },
+    "level_version": {
+      "title": "Level Version",
+      "type": "string"
+    },
+    "checksum": {
+      "title": "Checksum",
+      "type": "string"
+    },
+    "rule_profile_id": {
+      "title": "Rule Profile Id",
+      "type": "string"
+    },
+    "config_version": {
+      "title": "Config Version",
+      "type": "string"
+    },
+    "asset_manifest": {
+      "additionalProperties": true,
+      "title": "Asset Manifest",
+      "type": "object"
+    },
+    "tiles": {
+      "items": {
+        "$ref": "#/$defs/LevelTileDTO"
+      },
+      "title": "Tiles",
+      "type": "array"
+    }
+  },
+  "required": [
+    "level_id",
+    "level_version",
+    "checksum",
+    "rule_profile_id",
+    "config_version",
+    "asset_manifest",
+    "tiles"
+  ],
+  "title": "LevelConfigDTO",
+  "type": "object"
+}

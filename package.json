@@ -1,0 +1,37 @@
+{
+  "name": "mahjong-hule",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "build": "pnpm --filter @mahjong/game build && pnpm --filter @mahjong/admin build",
+    "build:admin": "pnpm --filter @mahjong/admin build",
+    "build:game": "pnpm --filter @mahjong/game build",
+    "contracts:export": "python scripts/export_contracts.py",
+    "dev:admin": "pnpm --filter @mahjong/admin dev",
+    "dev:game": "pnpm --filter @mahjong/game dev",
+    "format:check": "prettier . --check",
+    "lint:ts": "eslint . --max-warnings=0",
+    "openapi:export": "python scripts/export_openapi_snapshot.py",
+    "test:ts": "vitest run --passWithNoTests"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.1.0",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0",
+    "prettier": "^3.9.4",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.63.0",
+    "vitest": "^4.1.10"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.23.0",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "element-plus": "^2.14.2",
+    "pinia": "^3.0.4",
+    "vite": "^8.1.3",
+    "vue": "^3.5.39"
+  }
+}

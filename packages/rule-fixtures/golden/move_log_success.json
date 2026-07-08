@@ -1,0 +1,47 @@
+{
+  "request_id": "golden_success_001",
+  "moves": [
+    {
+      "move_id": "golden_move_001",
+      "session_id": "golden_session",
+      "action": "click",
+      "client_seq": 1,
+      "tile_id": "golden_tile_001",
+      "layer": 0,
+      "x": 100,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_001",
+      "created_at_ms": 1000,
+      "payload": {}
+    },
+    {
+      "move_id": "golden_move_002",
+      "session_id": "golden_session",
+      "action": "click",
+      "client_seq": 2,
+      "tile_id": "golden_tile_002",
+      "layer": 0,
+      "x": 190,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_002",
+      "created_at_ms": 2000,
+      "payload": {}
+    },
+    {
+      "move_id": "golden_move_003",
+      "session_id": "golden_session",
+      "action": "click",
+      "client_seq": 3,
+      "tile_id": "golden_tile_003",
+      "layer": 1,
+      "x": 280,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_003",
+      "created_at_ms": 3000,
+      "payload": {}
+    }
+  ]
+}

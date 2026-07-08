@@ -1,0 +1,52 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "rule_profile_id": {
+      "title": "Rule Profile Id",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "slot_capacity": {
+      "title": "Slot Capacity",
+      "type": "integer"
+    },
+    "match_count": {
+      "title": "Match Count",
+      "type": "integer"
+    },
+    "cover_threshold": {
+      "title": "Cover Threshold",
+      "type": "number"
+    },
+    "fail_policy": {
+      "additionalProperties": true,
+      "title": "Fail Policy",
+      "type": "object"
+    },
+    "revive_policy_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Revive Policy Id"
+    }
+  },
+  "required": [
+    "rule_profile_id",
+    "version",
+    "slot_capacity",
+    "match_count",
+    "cover_threshold",
+    "fail_policy"
+  ],
+  "title": "RuleProfileDTO",
+  "type": "object"
+}

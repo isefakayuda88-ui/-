@@ -1,0 +1,19 @@
+{
+  "request_id": "golden_illegal_001",
+  "moves": [
+    {
+      "move_id": "golden_bad_move_001",
+      "session_id": "golden_session",
+      "action": "click",
+      "client_seq": 1,
+      "tile_id": "missing_tile",
+      "layer": 0,
+      "x": 100,
+      "y": 120,
+      "type": "bamboo_1",
+      "slot_hash": "golden_slot_001",
+      "created_at_ms": 1000,
+      "payload": {}
+    }
+  ]
+}

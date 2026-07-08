@@ -1,0 +1,111 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "move_id": {
+      "title": "Move Id",
+      "type": "string"
+    },
+    "session_id": {
+      "title": "Session Id",
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "click",
+        "prop",
+        "revive",
+        "shuffle",
+        "undo"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "client_seq": {
+      "title": "Client Seq",
+      "type": "integer"
+    },
+    "tile_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Tile Id"
+    },
+    "layer": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Layer"
+    },
+    "x": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "X"
+    },
+    "y": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Y"
+    },
+    "type": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Type"
+    },
+    "slot_hash": {
+      "title": "Slot Hash",
+      "type": "string"
+    },
+    "created_at_ms": {
+      "title": "Created At Ms",
+      "type": "integer"
+    },
+    "payload": {
+      "additionalProperties": true,
+      "title": "Payload",
+      "type": "object"
+    }
+  },
+  "required": [
+    "move_id",
+    "session_id",
+    "action",
+    "client_seq",
+    "slot_hash",
+    "created_at_ms"
+  ],
+  "title": "MoveLogDTO",
+  "type": "object"
+}

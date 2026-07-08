@@ -1,0 +1,16 @@
+node_modules
+dist
+build
+coverage
+.venv
+.pytest_cache
+.ruff_cache
+pnpm-lock.yaml
+AGENTS.md
+claude.md
+开发计划.md
+启动命令.md
+packages/contracts/schema/*.json
+packages/contracts/src/generated.ts
+services/api/openapi.snapshot.json
+*.docx
